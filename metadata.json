@@ -1,0 +1,6 @@
+{
+  "name": "Guitar Chord Detector",
+  "description": "Real-time acoustic and electric guitar chord detection with harmonic chromagram, interactive fretboard diagrams, tuner, chord progression recorder, and multi-format export.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
